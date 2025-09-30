@@ -1,0 +1,40 @@
+{
+  "meals": [
+    {
+      "idMeal": "52772",
+      "strMeal": "Teriyaki Chicken Casserole",
+      "strCategory": "Chicken",
+      "strArea": "Japanese",
+      "strInstructions": "Preheat oven to 350°F (175°C). Cook chicken and rice. Mix sauce, bake with veggies...",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+      "strTags": "Meat,Casserole",
+      "strYoutube": "https://www.youtube.com/watch?v=4aZr5hZXP_s",
+      "strIngredient1": "Soy Sauce",
+      "strMeasure1": "3/4 cup",
+      "strIngredient2": "Water",
+      "strMeasure2": "1/2 cup",
+      "strIngredient3": "Brown Sugar",
+      "strMeasure3": "1/4 cup",
+      "strIngredient4": "Ginger",
+      "strMeasure4": "1/2 tsp",
+      "strIngredient5": "Garlic",
+      "strMeasure5": "1/2 tsp"
+    },
+    {
+      "idMeal": "52804",
+      "strMeal": "Poutine",
+      "strCategory": "Miscellaneous",
+      "strArea": "Canadian",
+      "strInstructions": "Fry potatoes until crisp. Top with cheese curds and hot gravy. Serve immediately.",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg",
+      "strTags": "Savory,Fast",
+      "strYoutube": "https://www.youtube.com/watch?v=UVAMAoA2_WU",
+      "strIngredient1": "Potatoes",
+      "strMeasure1": "5 large",
+      "strIngredient2": "Cheese Curds",
+      "strMeasure2": "2 cups",
+      "strIngredient3": "Gravy",
+      "strMeasure3": "2 cups"
+    }
+  ]
+}

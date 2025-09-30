@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recetario • API</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Recetario con API: busca por nombre o ingrediente, guarda favoritos y descubre recetas al azar.">
+</head>
+<body class="theme-light">
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="" class="logo" />
+      <span>Recetario</span>
+    </div>
+    <div class="actions">
+      <button id="themeBtn" class="btn" aria-pressed="false" title="Cambiar tema">Tema</button>
+      <a class="btn github" href="#" id="repoLink" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <form id="searchForm" class="search">
+        <label class="visually-hidden" for="q">Buscar recetas</label>
+        <input id="q" name="q" type="search" placeholder="Buscar por nombre (ej. pasta)..." autocomplete="off" />
+        <button class="btn primary" type="submit">Buscar</button>
+      </form>
+
+      <div class="filters">
+        <div class="chip-group" role="group" aria-label="Búsqueda por ingrediente">
+          <input id="byName" type="radio" name="mode" value="name" checked />
+          <label for="byName" class="chip">Nombre</label>
+          <input id="byIngredient" type="radio" name="mode" value="ingredient" />
+          <label for="byIngredient" class="chip">Ingrediente</label>
+        </div>
+        <button id="randomBtn" class="btn">Sorpresa 🍳</button>
+        <button id="favoritesBtn" class="btn">Favoritos ⭐</button>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite" class="grid"></section>
+    <template id="cardTpl">
+      <article class="card skeleton">
+        <div class="thumb"></div>
+        <div class="card-body">
+          <h3 class="title"></h3>
+          <p class="muted">Cargando...</p>
+          <div class="card-actions">
+            <button class="btn small outline">Ver</button>
+            <button class="btn small">⭐</button>
+          </div>
+        </div>
+      </article>
+    </template>
+  </main>
+
+  <dialog id="modal">
+    <button id="closeModal" class="icon-btn" aria-label="Cerrar">✕</button>
+    <div id="modalContent" class="modal-content" role="document"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
